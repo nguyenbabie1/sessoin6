@@ -64,7 +64,6 @@ INSERT INTO orders VALUES
 (107, 2, '2025-01-11', 'Completed'),
 (108, 3, '2025-01-12', 'Completed');
 
-
 INSERT INTO order_items VALUES
 
 (1, 101, 1, 1, 20000000),
